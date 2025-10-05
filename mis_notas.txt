@@ -1,0 +1,3 @@
+Hoy aprendí cómo manejar archivos en Java.
+Me pareció interesante cómo se puede leer y escribir fácilmente.
+Voy entendiendo mejor cómo funcionan los flujos de datos.
